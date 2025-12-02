@@ -11,13 +11,15 @@
 </head>
 
 <body onscroll="hide()">
-    <button id="menu-button" onclick="changeVisivility()">Menu</button>
-    <div class="menu-container">
-
-        <div id="menuList" class="menu-list">
-            <a href="#about" onclick="hide()">About me</a>
-            <a href="#projects" onclick="hide()">Projects</a>
-            <a href="#contact" onclick="hide()">Contact</a>
+    <!-- Cambiar para que el contenedor sea el q esta fijado en el css-->
+    <div class="contenedor">
+        <button id="menu-button" onclick="changeVisivility()">Menu</button>
+        <div class="menu-container">
+            <div id="menuList" class="menu-list">
+                <a href="#about" onclick="hide()">About me</a>
+                <a href="#projects" onclick="hide()">Projects</a>
+                <a href="#contact" onclick="hide()">Contact</a>
+            </div>
         </div>
     </div>
 
@@ -29,8 +31,7 @@
         <section>
             <h2 id="about">About me</h2>
             <p>Student of Multiplatform Application Development (DAM). Focused on backend, APIs, automation, deployment
-                and
-                apps.</p>
+                and apps.</p>
         </section>
         <section>
             <h2>Technologies</h2>
