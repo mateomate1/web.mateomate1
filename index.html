@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="Styles/index.css">
+    <script src="Scripts/index.js"></script>
+    <script src="Elements/navbar.js"></script>
+    <title>mateomate1</title>
+</head>
+
+<body onscroll="hide()">
+    <button id="menu-button" onclick="changeVisivility()">Menu</button>
+    <div class="menu-container">
+
+        <div id="menuList" class="menu-list">
+            <a href="#about" onclick="hide()">About me</a>
+            <a href="#projects" onclick="hide()">Projects</a>
+            <a href="#contact" onclick="hide()">Contact</a>
+        </div>
+    </div>
+
+    <header>
+        <h1>Mateo Ayarra</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2 id="about">About me</h2>
+            <p>Student of Multiplatform Application Development (DAM). Focused on backend, APIs, automation, deployment
+                and
+                apps.</p>
+        </section>
+        <section>
+            <h2>Technologies</h2>
+            <ul>
+                <li>Languages: Java, Python, JavaScript, JSON, XML</li>
+                <li>Frameworks: Spring Boot, Hibernate</li>
+                <li>Databases: MySQL, SQLite</li>
+                <li>Tools: Git, GitHub, Docker, Maven, Android Studio, IntelliJ</li>
+                <li>Data formats and parsing: XML (DOM), JSON, CSV, Properties, TXT</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Featured projects</h2>
+            <article>
+                <h3><a href="Projects/TreeGeneratos.html">Tree Generator Repository</a></h3>
+                <p>Repository focused on generating a file tree from a folder. Includes a file filter class and a
+                    comparator for custom sorting. The main class recursively traverses folders, applies the filter, and
+                    processes an ordered file list.</p>
+            </article>
+
+            <article>
+                <h3>Shared Routes App</h3>
+                <p>Demo application for students to create groups, manage destinations, and share trips by car, bus,
+                    train or bike. Designed as a social network for trips, with group payment management for fuel and
+                    other expenses.</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Current goals</h2>
+            <!-- checked-->
+            <input type="checkbox"> Publish reusable libraries on GitHub Packages / Maven Central
+            <br>
+            <input type="checkbox"> Design scalable backend architectures
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Contact: GitHub profile or email on request</p>
+    </footer>
+</body>
+
+</html>
