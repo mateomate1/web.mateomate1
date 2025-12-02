@@ -1,19 +1,22 @@
 function show() {
     var el = document.getElementById("menuList");
-    el.style.display = "contents";
+    el.classList.remove("hidden");
 }
 
 function hide() {
     var el = document.getElementById("menuList");
-    el.style.display = "none";
+    el.classList.add("hidden");
 }
 
 function changeVisivility() {
     var el = document.getElementById("menuList");
-
-    if (el.style.display === "none") {
+    if (el.classList.contains("hidden")) {
         show();
     } else {
         hide();
     }
 }
+
+window.addEventListener("scroll", function() {
+    hide();
+});
